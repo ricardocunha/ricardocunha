@@ -47,7 +47,7 @@ Earlier: [wAIllet](https://github.com/ricardocunha/waillet-mono) (AI-powered cry
 
 21 years building software · 18 public repos · 43 followers · 27 stars · 1,305 contributions in the last year
 
-MCP usage: 396 events in total · 396 in the last 7 days · most-called tool `get_stats`
+MCP usage: 573 events in total · 573 in the last 7 days · most-called tool `get_stats`
 
 ## Background
 
