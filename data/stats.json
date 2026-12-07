@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-06T14:26:26.213Z",
+  "generatedAt": "2026-12-07T17:01:23.861Z",
   "github": {
     "user": "ricardocunha",
     "publicRepos": 18,
     "followers": 43,
-    "contributionsLastYear": 1549,
+    "contributionsLastYear": 1573,
     "stars": 27
   },
   "mcp": {
-    "mcp_events_total": 1059,
-    "mcp_events_7d": 607,
+    "mcp_events_total": 1093,
+    "mcp_events_7d": 487,
     "tool_calls": {
       "book_call": 1,
       "get_available_slots": 2,
@@ -17,9 +17,9 @@
       "get_stats": 39
     },
     "clients": {
-      "curl": 40,
       "agenttru.st": 3,
-      "claude-code": 1016
+      "claude-code": 1050,
+      "curl": 40
     }
   }
 }
