@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-12T20:31:09.624Z",
+  "generatedAt": "2026-12-12T20:42:29.787Z",
   "github": {
     "user": "ricardocunha",
     "publicRepos": 20,
     "followers": 43,
-    "contributionsLastYear": 1668,
+    "contributionsLastYear": 1669,
     "stars": 27
   },
   "mcp": {
@@ -18,12 +18,12 @@
       "book_call": 1
     },
     "clients": {
+      "agenttru.st": 3,
       "browser": 3,
       "claude-code": 1783,
       "curl": 40,
       "mozilla5.0 compatible censysinspect1.1 h": 1,
-      "orca": 1,
-      "agenttru.st": 3
+      "orca": 1
     }
   }
 }
