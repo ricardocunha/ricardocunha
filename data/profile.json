@@ -49,6 +49,11 @@
       "title": "Botcarta",
       "url": "https://github.com/ricardocunha/botcarta",
       "visibility": "public",
+      "image": {
+        "src": "https://ricardocunha.github.io/botcarta/index.png",
+        "alt": "A Botcarta diagram of the running parts of OpenBot, under the headline: How AI bots work, in diagrams you can check",
+        "href": "https://ricardocunha.github.io/botcarta/"
+      },
       "pitch": "Open-source diagrams that explain how AI bots work, where every node links to the source that backs it up.",
       "details": "Eight interactive diagrams show how OpenBot and Grok Bot handle channels, messaging, routines and more. OpenBot is traced from its source code at one pinned commit, Grok Bot from xAI's public pages. Open the gallery at https://ricardocunha.github.io/botcarta/",
       "stack": ["JavaScript", "Node.js", "SVG", "Archify", "GitHub Actions"],
