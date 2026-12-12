@@ -43,6 +43,21 @@
         "Apache-2.0, including every model it uses"
       ],
       "status": "Full pipeline runs on a local Kubernetes cluster. No accuracy figure yet: there are no labelled clips, so thresholds are uncalibrated."
+    },
+    {
+      "name": "botcarta",
+      "title": "Botcarta",
+      "url": "https://github.com/ricardocunha/botcarta",
+      "visibility": "public",
+      "pitch": "Open-source diagrams that explain how AI bots work, where every node links to the source that backs it up.",
+      "details": "Eight interactive diagrams show how OpenBot and Grok Bot handle channels, messaging, routines and more. OpenBot is traced from its source code at one pinned commit, Grok Bot from xAI's public pages. Open the gallery at https://ricardocunha.github.io/botcarta/",
+      "stack": ["JavaScript", "Node.js", "SVG", "Archify", "GitHub Actions"],
+      "facts": [
+        "8 diagrams and 90 nodes across two bots",
+        "The build stops when a node cites no evidence",
+        "Apache-2.0 code, CC BY 4.0 diagrams"
+      ],
+      "status": "Live. An independent project, not affiliated with OpenBot or xAI."
     }
   ],
   "earlier": [

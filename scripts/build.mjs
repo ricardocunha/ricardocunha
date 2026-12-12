@@ -16,6 +16,7 @@ const SEP = ' · ';
 // Tools exposed by the MCP server in ricardocunha/ricardocunha-website. Keep in sync with its README.
 export const MCP_TOOLS = ['get_resume', 'get_projects', 'get_available_slots', 'book_call', 'get_stats'];
 export const MCP_DOCS_URL = 'https://ricardocunha.dev/developers';
+const SITE_URL = 'https://ricardocunha.dev';
 
 const PREVIEW_MCP_URL = 'https://ricardocunha.dev/mcp';
 const PREVIEW_MCP_STATS = {
@@ -160,6 +161,7 @@ export function buildView(profile, stats, { assetsHref = 'assets/', rootHref = '
   const links = profile.links;
 
   const badges = [
+    { file: 'badge-website.svg', label: 'ricardocunha.dev', href: SITE_URL },
     { file: 'badge-github.svg', label: 'GitHub', href: links.github },
     { file: 'badge-linkedin.svg', label: 'LinkedIn', href: links.linkedin },
     { file: 'badge-stackoverflow.svg', label: 'Stack Overflow', href: links.stackoverflow },
