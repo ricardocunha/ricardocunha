@@ -41,6 +41,11 @@ A Python perception plane (RF-DETR detection, ByteTrack tracking, team clusterin
 Five services over six queues, scaling from zero on queue depth · 21 ADRs and JSON Schema contracts between Go and Python, checked for drift in CI · Apache-2.0, including every model it uses<br>
 Status: Full pipeline runs on a local Kubernetes cluster. No accuracy figure yet: there are no labelled clips, so thresholds are uncalibrated.
 
+**[botcarta](https://github.com/ricardocunha/botcarta)** · Open-source diagrams that explain how AI bots work, where every node links to the source that backs it up.<br>
+Eight interactive diagrams show how OpenBot and Grok Bot handle channels, messaging, routines and more. OpenBot is traced from its source code at one pinned commit, Grok Bot from xAI's public pages. Open the gallery at https://ricardocunha.github.io/botcarta/<br>
+8 diagrams and 90 nodes across two bots · The build stops when a node cites no evidence · Apache-2.0 code, CC BY 4.0 diagrams<br>
+Status: Live. An independent project, not affiliated with OpenBot or xAI.
+
 Earlier: [wAIllet](https://github.com/ricardocunha/waillet-mono) (AI-powered crypto wallet browser extension) · [freelens-karpenter-extension](https://github.com/ricardocunha/freelens-karpenter-extension) (Karpenter node pools, claims and pending pods inside FreeLens) · [stack-cli](https://github.com/ricardocunha/stack-cli) (Go CLI that scans a project and reports its languages, frameworks and cloud services) · [n8n-operator](https://github.com/ricardocunha/n8n-operator) (Kubernetes operator that deploys n8n)
 
 ## By the numbers
