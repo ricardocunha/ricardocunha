@@ -62,17 +62,6 @@ test('MCP setup link is absolute, so preview rebasing leaves it alone', () => {
   assert.match(out, /\]\(https:\/\/ricardocunha\.dev\/developers\)/);
 });
 
-test('a project that is not public is labelled beside its link', () => {
-  const project = { url: 'https://example.test', pitch: 'Pitch', details: 'Details', status: 'Live' };
-  const projects = [
-    { ...project, name: 'open', visibility: 'public' },
-    { ...project, name: 'closed', visibility: 'private, going public soon' },
-  ];
-  const out = render({ ...withoutMcp, projects }, {});
-  assert.match(out, /\*\*\[open\]\(https:\/\/example\.test\)\*\* · Pitch/);
-  assert.match(out, /\*\*\[closed\]\(https:\/\/example\.test\)\*\* `private, going public soon` · Pitch/);
-});
-
 test('SVGs are self-contained', () => {
   const svgs = [bannerSvg(profile, 'light'), bannerSvg(profile, 'dark'), badgeSvg('Stack Overflow'), badgeSvg('MCP · x', { accent: true })];
   for (const svg of svgs) {

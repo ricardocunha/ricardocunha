@@ -220,8 +220,6 @@ export function buildView(profile, stats, { assetsHref = 'assets/', rootHref = '
     projects: profile.projects.map((p) => ({
       name: p.name,
       url: p.url,
-      // A reader can open a public project. Any other state explains why its link does not work.
-      label: p.visibility === 'public' ? '' : (p.visibility ?? ''),
       pitch: p.pitch,
       details: p.details,
       factsLine: (p.facts ?? []).slice(0, 3).join(SEP),

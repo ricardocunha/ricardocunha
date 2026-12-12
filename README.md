@@ -29,19 +29,16 @@ Principal Architect in Brazil, working remotely with U.S. companies. I started i
 - Multi-region AWS EKS disaster recovery that met the company SLA three years running
 - Defined the department's Spec-Driven Development workflow for AI-assisted engineering
 
+**New:** [Botcarta](https://ricardocunha.github.io/botcarta/), interactive diagrams of how AI bots work.
+
 ## Building now
 
-**[botcarta](https://github.com/ricardocunha/botcarta)** · Open-source diagrams that explain how AI bots work, where every node links to the source that backs it up.<br>
-Eight interactive diagrams show how OpenBot and Grok Bot handle channels, messaging, routines and more. OpenBot is traced from its source code at one pinned commit, Grok Bot from xAI's public pages. Open the gallery at https://ricardocunha.github.io/botcarta/<br>
-8 diagrams and 90 nodes across two bots · The build stops when a node cites no evidence · Apache-2.0 code, CC BY 4.0 diagrams<br>
-Status: Live. An independent project, not affiliated with OpenBot or xAI.
-
-**[keelgw](https://github.com/ricardocunha/keelgw)** `private, going public soon` · Multi-tenant AI gateway that lets a small business govern how its people use AI: which models each member can reach, through which clients, and at what USD spend, all on the company's own provider accounts.<br>
+**[keelgw](https://github.com/ricardocunha/keelgw)** · Multi-tenant AI gateway that lets a small business govern how its people use AI: which models each member can reach, through which clients, and at what USD spend, all on the company's own provider accounts.<br>
 A Go streaming proxy sits between Claude Code, Claude Cowork or Codex and the company's Anthropic, Bedrock or OpenAI accounts. Members sign in with a work account instead of handling API keys; quota is reserved before each request and settled from token usage. Remote MCP servers are filtered and logged at the gateway.<br>
 About 0.6 ms median proxy overhead, measured locally against a mock provider · 24 Prometheus alert rules, each with a runbook · Built spec-first with OpenSpec: 19 changes, 8 ADRs<br>
 Status: Runs end to end on a laptop (kind plus an AWS emulator). Not deployed to AWS yet.
 
-**[sportsvision](https://github.com/ricardocunha/sportsvision)** `private, going public soon` · Turns football video into structured, evidence-backed offside decisions, and says so when it cannot make one.<br>
+**[sportsvision](https://github.com/ricardocunha/sportsvision)** · Turns football video into structured, evidence-backed offside decisions, and says so when it cannot make one.<br>
 A Python perception plane (RF-DETR detection, ByteTrack tracking, team clustering, homography) feeds a deterministic Go rules engine. Every detected pass gets an offside line, a margin in metres and a confidence built from seven named terms; INCONCLUSIVE and REVIEW_REQUIRED are first-class outcomes.<br>
 Five services over six queues, scaling from zero on queue depth · 21 ADRs and JSON Schema contracts between Go and Python, checked for drift in CI · Apache-2.0, including every model it uses<br>
 Status: Full pipeline runs on a local Kubernetes cluster. No accuracy figure yet: there are no labelled clips, so thresholds are uncalibrated.
