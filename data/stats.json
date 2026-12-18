@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T11:41:29.086Z",
+  "generatedAt": "2026-12-18T11:20:00.803Z",
   "github": {
     "user": "ricardocunha",
     "publicRepos": 20,
@@ -9,7 +9,7 @@
   },
   "mcp": {
     "mcp_events_total": 1973,
-    "mcp_events_7d": 379,
+    "mcp_events_7d": 313,
     "tool_calls": {
       "get_available_slots": 2,
       "get_projects": 1,
