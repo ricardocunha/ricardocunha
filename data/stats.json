@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T10:46:52.654Z",
+  "generatedAt": "2026-12-20T10:51:06.400Z",
   "github": {
     "user": "ricardocunha",
     "publicRepos": 20,
@@ -8,23 +8,23 @@
     "stars": 27
   },
   "mcp": {
-    "mcp_events_total": 1975,
-    "mcp_events_7d": 101,
+    "mcp_events_total": 1976,
+    "mcp_events_7d": 7,
     "tool_calls": {
+      "get_stats": 39,
       "book_call": 1,
       "get_available_slots": 2,
       "get_projects": 1,
-      "get_resume": 4,
-      "get_stats": 39
+      "get_resume": 4
     },
     "clients": {
+      "orca": 2,
+      "agenttru.st": 7,
       "browser": 6,
       "claude-code": 1907,
       "curl": 40,
       "grok-shell-ricardocunha": 12,
-      "mozilla5.0 compatible censysinspect1.1 h": 2,
-      "orca": 2,
-      "agenttru.st": 6
+      "mozilla5.0 compatible censysinspect1.1 h": 2
     }
   }
 }
